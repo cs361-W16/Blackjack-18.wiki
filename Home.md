@@ -1,5 +1,15 @@
+# <http://web.engr.oregonstate.edu/~hiltonm/classes/cs361/assignment4.html>
+
+## Requirements for this Assignment
+* Deal initial hands to both player and dealer
+* Player should be able to hit, stay or double down, split, or fold
+* The dealer should play following "Dealer Rules", and game should arrive at a resolution (win-lose-draw)
+* Initial Bet (Anti)
+* Card-By-Card Betting
+
 #Grading Rubric
 Here is how this assignment will be graded. Notice that there will be both individual and group scores
+
 
 ### Group Grading  
 ***
