@@ -1,5 +1,5 @@
-### Paper Prototype
+### Paper Prototype:
 
-![](http://s7.postimg.org/e0cfe080n/Empty_State.png)
-![](http://s7.postimg.org/p2hicg23b/Regular_State.png)
-![](http://s7.postimg.org/updv9x4lz/Error_State.png)
+![](http://res.cloudinary.com/lasaxjpu7/image/upload/v1457128986/Empty_State_hkbw0r.png)
+![](http://res.cloudinary.com/lasaxjpu7/image/upload/v1457128986/Regular_State_frfal3.png)
+![](http://res.cloudinary.com/lasaxjpu7/image/upload/v1457128986/Error_State_p5ru5r.png)
