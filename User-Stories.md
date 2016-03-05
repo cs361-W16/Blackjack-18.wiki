@@ -20,13 +20,18 @@ Confirmation:
 ***
 
 #### Card: 
-* As a player, I would like to have the options to hit, stay, double down or fold when appropriate  
+* As a player, I would like to have the options to hit, stay, split or double down when appropriate  
 
 #### Conversation: 
 * Each option will have it's own checks before it can be executed
+* **Hit** will be different for each player, as dealer has a hit limit at 16. Any higher, his turn is resolved. Player is 21.  
+* **Stay** Resolves player's turn.  
+* **Split** allows the player to split current hand into two separate hands if they are of same face or value. Player adds same betting value, and plays hands out as normal (same rules each hand).
+* **Double Down** double's player's bet, draws one extra card, and resolves turn.  
+
 
 #### Confirmation: 
-* Check if each option via web interface so that the code works correctly
+* Check if each option via web interface so that the code works correctly described above.
 
 ***
 
@@ -54,7 +59,8 @@ Confirmation:
 * The user will start off with an initial value of $200 
 * the user can bet with 1, 5, 10, 20 increments
 * When the user wins, they will win a multiplier of their bet
-* when the user loses, they lose whatever they bet 
+* If user has Black Jack, their winnings is 1.5x
+* when the user loses, they lose whatever they bet
 
 #### Confirmation: 
 * Check that the initial value is 200
